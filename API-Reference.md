@@ -4,7 +4,7 @@
 
 The Device Model loads SVG files containing polygons with information regarding the devices electrodes and channels embedded. 
 
-### Subscriptions
+### Device Model Subscriptions
 
 | Method      | Type    | Payload Body                          | Subscription                             |
 | ----------- | ------- | ------------------------------------- | ---------------------------------------- |
@@ -12,7 +12,7 @@ The Device Model loads SVG files containing polygons with information regarding 
 | device      | put     | `DmfDevice`                           | `microdrop/put/device-model/device`      |
 
 
-### Broadcasts
+### Device Model Broadcasts
 
 
 | Topic  |      Receiver      | Type  | Payload Body | Broadcast                                |
@@ -26,7 +26,7 @@ The Device Model loads SVG files containing polygons with information regarding 
 
 The Electrodes Model controls the on/off state of the devices electrodes/channels
 
-### Subscriptions
+### Electrodes Model Subscriptions
 
 | Method            | Type  | Payload Body                             | Subscription                             |
 | ----------------- | ----- | ---------------------------------------- | ---------------------------------------- |
@@ -35,7 +35,7 @@ The Electrodes Model controls the on/off state of the devices electrodes/channel
 | electrode-states  | put   | `electrode_states: obj, __head__: obj`   | `microdrop/put/electrodes-model/electrode-states` |
 | device-model      | state | `DmfDevice`                              | `microdrop/device-model/state/device`    |
 
-### Broadcasts
+### Electrodes Model Broadcasts
 
 
 | Topic      | Receiver | Type  | Payload Body                           | Broadcast                                |
@@ -48,7 +48,7 @@ The Electrodes Model controls the on/off state of the devices electrodes/channel
 
 ## Protocol Model
 
-### Subscriptions
+### Protocol Model Subscriptions
 
 | Method                  | Type    | Payload Body                             | Subscription                             |
 | ----------------------- | ------- | ---------------------------------------- | ---------------------------------------- |
@@ -69,7 +69,7 @@ The Electrodes Model controls the on/off state of the devices electrodes/channel
 | delete-step             | trigger | `stepNumber: int, __head__: obj`         | `trigger/protocol-model/delete-step`     |
 | insert-step             | trigger | `stepNumber: int, __head__: obj`         | `trigger/protocol-model/insert-step`     |
 
-### Broadcasts
+### Protocol Model Broadcasts
 
 | Topic              |     Receiver     |  Type   | Payload Body                     | Broadcast                                |
 | ------------------ | :--------------: | :-----: | :------------------------------- | :--------------------------------------- |
@@ -89,14 +89,14 @@ The Electrodes Model controls the on/off state of the devices electrodes/channel
 
 ## Routes Model
 
-### Subscriptions
+### Routes Model Subscriptions
 
 | Method            | Type  | Payload Body                             | Subscription                             |
 | ----------------- | ----- | ---------------------------------------- | ---------------------------------------- |
 | device-model      | state | `DmfDevice`                              | `device-model/state/device`              |
 | electrode-options | put   | `channels: obj` `electrode_states: obj, __head__: obj` | `put/electrodes-model/electrode-options` |
 
-### Broadcasts
+### Routes Model Broadcasts
 
 | Topic                  |                Receiver                | Type | Payload Body                             | Broadcast                               |
 | ---------------------- | :------------------------------------: | ---- | ---------------------------------------- | --------------------------------------- |
