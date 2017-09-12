@@ -84,4 +84,26 @@ The Electrodes Model controls the on/off state of the devices electrodes/channel
 | electrode-options  | electrodes-model |   put   | `...obj, __head__: obj`          | `put/electrodes-model/electrode-options` |
 | device             |   device-model   |   put   | `...obj, __head__: obj`          | `put/device-model/device`                |
 
+<br />
+
+
+## Routes Model
+
+### Subscriptions
+
+| Method            | Type  | Payload Body                             | Subscription                             |
+| ----------------- | ----- | ---------------------------------------- | ---------------------------------------- |
+| device-model      | state | `DmfDevice`                              | `device-model/state/device`              |
+| electrode-options | put   | `channels: obj` `electrode_states: obj, __head__: obj` | `put/electrodes-model/electrode-options` |
+
+### Broadcasts
+
+| Topic                  |                Receiver                | Type | Payload Body                             | Broadcast                               |
+| ---------------------- | :------------------------------------: | ---- | ---------------------------------------- | --------------------------------------- |
+| route-options          |             protocol-model             | put  | `drop_routes: obj` `repeat_duration_seconds: number` `route_repeats: int` `transition_duration_ms: int` `trail_length: int` `__head__: obj` | `put/{receiver}/route-options`          |
+| routes                 | ui-controller, droplet_planning_plugin | put  | `...obj` `__head__: obj`                 | `put/{receiver}/routes`                 |
+| route-repeats          |        droplet_planning_plugin         | put  | `routeRepeats: int` `__head__: obj`      | `put/{receiver}/route-repeats`          |
+| repeat-duration-s      |        droplet_planning_plugin         | put  | `repeatDurationSeconds: number` `__head__: obj` | `put/{receiver}/repeat-duration-s`      |
+| trail-length           |        droplet_planning_plugin         | put  | `trailLength: int` `__head__: obj`       | `put/{receiver}/trail-length`           |
+| transition-duration-ms |        droplet_planning_plugin         | put  | `transitionDurationMilliseconds: int` `__head__: obj` | `put/{receiver}/transition-duration-ms` |
 
