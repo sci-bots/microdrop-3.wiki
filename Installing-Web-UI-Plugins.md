@@ -1,5 +1,3 @@
-# Installing Web/UI Plugins
-
 UI plugins are standalone JavaScript files that generally render as PhosphorJS widgets. To install the plugins, copy the source file path into the ui plugins input field located at: http://localhost:PORT/plugin-manager , and press "Add Plugin".
 
 ## Retrieving UI Plugins
