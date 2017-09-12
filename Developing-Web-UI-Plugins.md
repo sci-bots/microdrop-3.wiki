@@ -1,5 +1,3 @@
-# Developing Web/UI Plugins
-
 There are no library dependencies/requirements asides from MQTT in order to develop plugins. For developers new to MQTT, see https://eclipse.org/paho/clients/js/
 
 However, you are free to use 
