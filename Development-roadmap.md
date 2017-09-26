@@ -19,7 +19,8 @@
 
 ## Session layout storage
 
- - [ ] Save/restore UI layout (PhosphorJS)
+ - [x] Save/restore UI layout (PhosphorJS)
+     * **Details?**
 
 ## Client library for synchronous calls
 
