@@ -1,10 +1,10 @@
 # Microdrop By Example - Creating a State Manager
 
-This tutorial provides an overview of developing applications Microdrop Applications (µApps) for Digital Microfluidics Platforms.
+This tutorial provides an overview of developing Microdrop Applications (µApps) for Digital Microfluidics Platforms.
 
 ## What is Digital Microfluidics?
 
-Digital Microfluidics, also known as: Liquid Processing Units (LPU), and Digital Biology is a fluid handling platform the operates the movement of fluid drops using a function board made up of pixels that change from attracting certain fluids (hydrophilic) when on, to repelling certain fluids (hydrophobic) when off. When you have a grid of these pixel-like units (aka fluxels) you can precisely control the fluids location allowing for such operations as: mix, dispense, split, and merge. By building programs on top of these four operations, you can build complex applications such as disease diagnosis, or at home genetic engineering. These chips have been used to control various liquid and biological samples including, but not limited to:
+Digital Microfluidics, also known as: Liquid Processing Units (LPUs) and Digital Biology is a fluid handling platform that controls the movement of fluid drops using a board made up of pixels that change from attracting certain fluids (hydrophilic) when on, to repelling certain fluids (hydrophobic) when off. When you have a grid of these pixel-like units (aka fluxels) you can precisely control the fluids location allowing for such operations as: mix, dispense, split, and merge. By building programs on top of these four operations, you can create complex applications for such things as disease diagnosis, or controlling cell cultures. These chips have been used to control various liquid and biological samples including, but not limited to:
 
 * Blood (http://microfluidics.utoronto.ca/research_dmfclinical.php)
 * Artificial Tissues (https://www.youtube.com/watch?v=8WOtmL2SS14)
