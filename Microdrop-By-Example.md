@@ -156,7 +156,7 @@ class SateSaverUI extends UIPlugin {
   }
 
   render() {
-    // this.element refers to the html node element of plugins panel shown at /device
+    // this.element refers to the html node element of plugins panel shown at /display
     this.element.innerHTML = "<b>Hello World!</b>";
   }
 }
@@ -179,7 +179,7 @@ Congrats. You've just made your first µApp & UI Plugin.
 * In the browser navigate to localhost:3000/plugin-manager 
 * Copy and paste the path of your plugin into the input field in the top panel. Press "Add Search Path"
 * The plugin should appear in the bottom panel, press "Enable"
-* Navigate to localhost:3000/device
+* Navigate to localhost:3000/display
 * You should now see "Hello World" in one of the panels
 
 ## Subscribing to microdrop's state
@@ -226,7 +226,7 @@ npm install jsoneditor
 npm run build
 ```
 
-* Reload localhost:3000/device, and you should see the json editor change as you draw paths and toggle fluxels!
+* Reload localhost:3000/display, and you should see the json editor change as you draw paths and toggle fluxels!
 
 ## Save snapshots
 
@@ -340,7 +340,11 @@ module.exports = StateSaverUI;
 
 ```
 
+* Install additional dependencies and rebuild.
+
 ```bash
 npm install lodash sillyname yo-yo
 npm run build
 ```
+
+* Reload localhost:3000/display
