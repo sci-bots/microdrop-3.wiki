@@ -343,7 +343,7 @@ module.exports = StateSaverUI;
 * Install additional dependencies and rebuild.
 
 ```bash
-npm install lodash sillyname yo-yo
+npm install lodash sillyname yo-yo @microdrop/async
 npm run build
 ```
 
