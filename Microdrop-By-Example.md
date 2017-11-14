@@ -230,8 +230,33 @@ npm run build
 
 ## Save snapshots
 
-This is great, but lets make the json editor a little more functional.
+This is great, but lets make the json editor a little more functional. Lets add "save" and "load" functionally by adding a couple methods to our UIPlugin ("takeSnapshot", and "loadSnapshot"). Notice that these methods are prefixed with the word "async". Since Microdrop is communicating with hardware, all of its functionality must be wrapped in javascript promises. All asynchronous calls are separated into there own library: MicrodropAsync to help make this distinction more obvious. 
 
+If you want to get the active electrodes for instance the following will not work:
+```javascript
+const microdrop = new MicrodropAsync();
+const electrodes = microdrop.electrodes.activeElectrodes(); # Bad
+console.log(electrodes);
+```
+
+Instead you must do one of the following:
+
+```javascript
+
+var getElectrodes = async() => {
+  const microdrop = new MicrodropAsync();
+  const electrodes = await microdrop.electrodes.activeElectrodes();
+  console.log(electrodes);
+}
+
+var getElectrodes = () => {
+  const microdrop = new MicrodropAsync();
+    microdrop.electrodes.activeElectrodes().then((electrodes) => {
+      console.log(electrodes);
+    });
+}
+
+```
 * Modify src/state-saver.js to the following
 
 ```javascript
