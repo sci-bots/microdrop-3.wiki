@@ -1,5 +1,3 @@
-# Creating a Python Plugin
-
 ## Requirements
 
 * Python >= 3.6 (requires asyncio)
