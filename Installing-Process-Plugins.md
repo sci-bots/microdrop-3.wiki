@@ -1,4 +1,9 @@
+This page is deprecated. 
+***
+
 Process plugins can be installed through adding the plugins folder at http://localhost:PORT/plugin-manager , or by launching the plugin on its own through the command line.
+
+
 
 
 ## Retrieving Process Plugins
