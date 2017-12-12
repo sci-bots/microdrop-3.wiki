@@ -5,7 +5,7 @@
  - Auto-launch list
      * How to store this?
      * How is this list set?
- - [ ] Export plugin(s) state
+ - [x] Export plugin(s) state
  - [ ] Plugin bundles
      * Is this done?  Maybe just as Conda meta-packages?
  - [x] Package Python and Javascript plugins as Conda packages
@@ -24,23 +24,24 @@
 
 ## Client library for synchronous calls
 
- - [ ] Python
- - [ ] Javascript
+ - [x] Python
+ - [x] Javascript
 
 ## State explorer
 
- - [ ] Display plugin states
- - [ ] Inspect and modify
+ - [x] Display plugin states
+ - [x] Inspect and modify
 
 ## Developer shells (Python and javascript)
 
- - Python
- - Javascript
- - Include default libraries, etc.
- - Run script or interactive shell
+ - [x] Python
+ - [x] Javascript
+ - [x] Include default libraries, etc.
+ - [x] Run script or interactive shell
 
 ## Droplet object
 
- - Translation of relative movements to electrode sequence
+ - [ ] Translation of relative movements to electrode sequence
 
 ## Graph representation
+ - [ ] Node-RED plugin (or a tutorial of how to use Node-RED with microdrop)
