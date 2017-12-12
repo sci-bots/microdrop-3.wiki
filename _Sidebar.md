@@ -8,10 +8,6 @@
 * [Subscriptions](API-Reference#electrodes-model-subscriptions)
 * [Broadcasts](API-Reference#electrodes-model-broadcasts)
 
-[**Protocol Model**](API-Reference#protocol-model)
-* [Subscriptions](API-Reference#protocol-model-subscriptions)
-* [Broadcasts](API-Reference#protocol-model-broadcasts)
-
 [**Routes Model**](API-Reference#routes-model)
 * [Subscriptions](API-Reference#routes-model-subscriptions)
 * [Broadcasts](API-Reference#routes-model-broadcasts)
