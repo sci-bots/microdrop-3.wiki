@@ -16,7 +16,7 @@ First, ensure that Microdrop is running on your computer:
 >> microdrop-3.0.cmd
 ```
 
-Then navigate in your web browser to: "http://localhost:PORT/plugin-manager". Input the location of the plugin, such as: C:\Path\To\state-saver\microdrop.json into the "Add Plugin" input field, and select "Add Plugin"
+Then navigate in your web browser to: "http://localhost:PORT/plugin-manager". Input the location of the plugin, such as: /path/to/state-saver/microdrop.json into the "Add Plugin" input field, and select "Add Plugin"
 
 
 
