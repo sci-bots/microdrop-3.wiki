@@ -48,6 +48,25 @@ jupyter lab
 # A jupyterlab environment should open in your web browser
 ```
 
+## Introduction to Python 3.5's asyncio library
+
+You might have been hearing more and more about asynchronous programming as of late thanks to Python 3.5, and NodeJS 8 . Python's asyncio library helps with the handling of waiting on requests from communication protocols like http or mqtt. Normally, this would be done either through callbacks (passing functions as parameters called upon a message being received), or by blocking execution of your code through a while loop. Instead Python 3 introduces Futures: an object that is resolved later on, and who's value can be awaited upon when necessary.
+
+For more information, I recommend checking out https://www.blog.pythonlibrary.org/2016/07/26/python-3-an-intro-to-asyncio/. 
+
+### How does this effect writing recipes for microdrop? 
+Your recipe/protocol needs to be written using python 3's new helper syntax for asynchronous methods. If you want to write your recipes without callbacks, you can use microdrops 'execute' method, that expects an asynchronous function (which uses the 'async' decoration keyword), with each asynchronous operation (such as those from microdrop_client) prefixed with the 'await' keyword.
+
+```python
+async def my_recipe(microdrop, args):
+    plugin = 'some-microdrop-plugin'
+    action = 'some-action'
+    data = await microdrop.trigger_plugin(plugin, action, {})
+    return data
+
+microdrop.execute(my_recipe, args)
+```
+
 ## Import microdrop_client
 
 Open a new Python 3 Jupyter Notebook and enter the following into a new cell
@@ -74,7 +93,7 @@ print(subs)
 #['microdrop/put/electrodes-model/active-electrodes', 'microdrop/trigger/electrodes-model/toggle-electrode', #'microdrop/web-server/signal/running-state-requested', 'microdrop/trigger/electrodes-model/get-subscriptions']
 ```
 
-2. It looks like we want to publish to 'electrodes-model/active-electrodes'. The microdrop_client contains helper functions to make this more simple. Although you will need to be a bit familiar with Python 3's asyncio library. Past the following into another cell:
+2. It looks like we want to publish to 'electrodes-model/active-electrodes'. The microdrop_client contains helper functions to make this more simple. Although you will need to be a bit familiar with Python 3's asyncio library. Enter the following into another cell:
 ```python
 electrodes = ['electrode053', 'electrode087','electrode052','electrode049','electrode051','electrode084','electrode048','electrode004','electrode005']
 
