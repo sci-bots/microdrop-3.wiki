@@ -127,3 +127,5 @@ wait_for(microdrop.put_plugin('routes-model', 'route', r))
 routes = wait_for(microdrop.get_state('routes-model', 'routes'))
 wait_for(microdrop.trigger_plugin('routes-model', 'execute', {'routes': routes}))
 ```
+
+[Python Plugin](https://github.com/Lucaszw/microdrop-python-client/blob/master/notebooks/tutorial.ipynb)
