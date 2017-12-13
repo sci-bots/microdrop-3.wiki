@@ -1,36 +1,29 @@
-# Microdrop 3.0
+# Microdrop 3
 
-[![Build status](https://ci.appveyor.com/api/projects/status/cnb2m5x6a85kti5d?svg=true)](https://ci.appveyor.com/project/SciBots/microdrop-3-0-wikbc)
+[![Build status](https://ci.appveyor.com/api/projects/status/cnb2m5x6a85kti5d?svg=true)](https://ci.appveyor.com/project/SciBots/microdrop-3-wikbc)
+[![Build Status](https://travis-ci.org/sci-bots/microdrop-3.svg?branch=master)](https://travis-ci.org/sci-bots/microdrop-3)
+
 
 Microdrop with MQTT communication and web front end
 
-## Installing From NPM
+## Installing From NPM (Latest, or Release)
 
 ```sh
-> npm install microdrop-3.0
-> microdrop-3.0.cmd
-```
-
-## Installing From Conda
-
-```sh
-> conda config --add channels lucaszw
-# Install microdrop-3 without plugins:
-> conda install microdrop-3
-# Install microdrop-3 with common plugins:
-> conda install microdrop-3-bundle
+# Install latest:
+> npm install https://github.com/sci-bots/microdrop-3
+# Install latest release:
+> npm install microdrop
 > microdrop-3
 ```
 
-## Installing From Source
+## Installing From Source (Latest)
 
 ```sh
-> git clone https://github.com/Lucaszw/microdrop-3.0
-> cd microdrop-3.0
+> git clone --recursive https://github.com/Lucaszw/microdrop-3
+> cd microdrop-3
+> npm i --global gulp
+> npm i --global --production windows-build-tools # windows only
 > npm install
-> node index.js
+> gulp build
+> gulp start:microdrop
 ```
-
-## Docs
-
-**[Visist project wiki](https://github.com/Lucaszw/microdrop-3.0/wiki)**
