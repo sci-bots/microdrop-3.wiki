@@ -1,5 +1,3 @@
-# Contribution Guide
-
 ## Unix Line Endings
 
 ## If contributing a package name, use the following name conventions:
