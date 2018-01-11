@@ -23,6 +23,7 @@
 ## Pull Requests:
 - Squash PR's into a single commit
 - Ensure commit's do not contain unnecessary line deletions or refactoring
+- See: https://gist.github.com/stephenparish/9941e89d80e2bc58a153
 
 ## Branch handling
 - Actively commit to master
