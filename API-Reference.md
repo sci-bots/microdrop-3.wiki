@@ -1,6 +1,6 @@
-Microdrop-3 is built on top of the MQTT standard. The various endpoints are listed below (subscriptions being items you can publish to, and broadcasts being channels you can subscribe to).
+MicroDrop-3 is built on top of the MQTT standard. The various endpoints are listed below (subscriptions being items you can publish to, and broadcasts being channels you can subscribe to).
 
-If you are developing in Python 3 or Javascript: Microdrop client libraries are available to you which wrap the various channels around Python 3 and ES 6 async standards. Examples are available for both Python and Javascript in the wiki.
+If you are developing in Python 3 or Javascript: MicroDrop client libraries are available to you which wrap the various channels around Python 3 and ES 6 async standards. Examples are available for both Python and Javascript in the wiki.
 <br/>
 
 ## Device Model

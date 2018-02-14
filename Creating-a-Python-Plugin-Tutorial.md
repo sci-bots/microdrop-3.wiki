@@ -3,8 +3,8 @@
 * Python >= 3.6 (requires asyncio)
 * Nodejs >= 8 (requires async)
 
-* [Microdrop 3](https://github.com/sci-bots/microdrop-3#installing-from-npm-latest-or-release)
-* [Microdrop Python Client](https://github.com/Lucaszw/microdrop-python-client)
+* [MicroDrop 3](https://github.com/sci-bots/microdrop-3#installing-from-npm-latest-or-release)
+* [MicroDrop Python Client](https://github.com/Lucaszw/microdrop-python-client)
 
 Optional
 * [Jupyterlab](https://github.com/jupyterlab/jupyterlab#getting-started)
@@ -12,7 +12,7 @@ Optional
 
 ## Installing Dependencies
 
-### Install Microdrop
+### Install MicroDrop
 
 ```bash
 npm i --global microdrop
@@ -22,7 +22,7 @@ microdrop-3
 #  or visit localhost:3000 (no filebrowser, terminal, or notebooks)
 ```
 
-### Install Microdrop Python Client
+### Install MicroDrop Python Client
 
 ```bash
 pip install microdrop_client
@@ -72,8 +72,8 @@ microdrop.execute(my_recipe, args)
 Open a new Python 3 Jupyter Notebook and enter the following into a new cell
 
 ```python
-from microdrop_client import Microdrop
-microdrop = Microdrop()
+from microdrop_client import MicroDrop
+microdrop = MicroDrop()
 wait_for = microdrop.loop.run_until_complete
 ```
 

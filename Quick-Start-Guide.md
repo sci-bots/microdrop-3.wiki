@@ -1,9 +1,9 @@
-# Install Microdrop 3
+# Install MicroDrop 3
 
-1. [Download and install Microdrop 3](#1-download-and-install-microdrop-3)
-2. [Launch Microdrop 3](#2-launch-microdrop-3)
+1. [Download and install MicroDrop 3](#1-download-and-install-microdrop-3)
+2. [Launch MicroDrop 3](#2-launch-microdrop-3)
 
-## 1. Download and Install Microdrop 3
+## 1. Download and Install MicroDrop 3
 
 Ensure you have nodejs installed on your computer (found here: nodejs.org)
 Ensure you have git installed on your computer (found here: https://git-scm.com/downloads)
@@ -16,7 +16,7 @@ npm run bootstrap
 npm run build
 ```
 
-## 2. Launch Microdrop 3
+## 2. Launch MicroDrop 3
 From inside the microdrop-3 repository, run the following:
 ```
 npm run start

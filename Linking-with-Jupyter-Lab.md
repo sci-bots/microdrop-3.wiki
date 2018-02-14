@@ -1,6 +1,6 @@
 # Linking with JupyterLab
 
-So long as Microdrop is running, you can control microdrop-3 ui plugins via JupyterLab. 
+So long as MicroDrop is running, you can control microdrop-3 ui plugins via JupyterLab. 
 In order to accomplish this, perform the following steps:
 
 1. Navigate to the root of the microdrop package. If installed globally, this will be ```${nodemodules root}/microdrop```
@@ -35,7 +35,7 @@ cd ../..
 gulp link:jupyterlab
 ```
 
-4. Start Microdrop
+4. Start MicroDrop
 ```
 # run:
 microdrop-3

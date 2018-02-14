@@ -1,6 +1,6 @@
-# Microdrop By Example - Creating a State Manager
+# MicroDrop By Example - Creating a State Manager
 
-This tutorial provides an overview of developing Microdrop Applications (µApps) for Digital Microfluidics Platforms.
+This tutorial provides an overview of developing MicroDrop Applications (µApps) for Digital Microfluidics Platforms.
 
 ## What is Digital Microfluidics?
 
@@ -23,7 +23,7 @@ Digital Microfluidics is not only a platform for biologists, chemists, and engin
 * Sci-Bots (http://www.sci-bots.com/)
 
 
-## Installing Microdrop
+## Installing MicroDrop
 
 You can install microdrop either through npm or from source. For this tutorial lets clone from source (you must clone with --recurse flag):
 
@@ -92,7 +92,7 @@ mkdir build
     "webpack": "^3.8.1"
   },
   "keywords": [
-    "Microdrop",
+    "MicroDrop",
     "Save",
     "State",
     "Plugin"
@@ -174,7 +174,7 @@ module.exports = SateSaverUI;
 
 Congrats. You've just made your first µApp & UI Plugin.
 
-## Linking a plugin with Microdrop
+## Linking a plugin with MicroDrop
 
 * In the browser navigate to localhost:3000/plugin-manager 
 * Copy and paste the path of your plugin into the input field in the top panel. Press "Add Search Path"
@@ -230,11 +230,11 @@ npm run build
 
 ## Save snapshots
 
-This is great, but lets make the json editor a little more functional. Lets add "save" and "load" functionally by adding a couple methods to our UIPlugin ("takeSnapshot", and "loadSnapshot"). Notice that these methods are prefixed with the word "async". Since Microdrop is communicating with hardware, all of its functionality must be wrapped in javascript promises. All asynchronous calls are separated into there own library: MicrodropAsync to help make this distinction more obvious. 
+This is great, but lets make the json editor a little more functional. Lets add "save" and "load" functionally by adding a couple methods to our UIPlugin ("takeSnapshot", and "loadSnapshot"). Notice that these methods are prefixed with the word "async". Since MicroDrop is communicating with hardware, all of its functionality must be wrapped in javascript promises. All asynchronous calls are separated into there own library: MicroDropAsync to help make this distinction more obvious. 
 
 If you want to get the active electrodes for instance the following will not work:
 ```javascript
-const microdrop = new MicrodropAsync();
+const microdrop = new MicroDropAsync();
 const electrodes = microdrop.electrodes.activeElectrodes(); # Bad
 console.log(electrodes);
 ```
@@ -244,13 +244,13 @@ Instead you must do one of the following:
 ```javascript
 
 var getElectrodes = async() => {
-  const microdrop = new MicrodropAsync();
+  const microdrop = new MicroDropAsync();
   const electrodes = await microdrop.electrodes.activeElectrodes();
   console.log(electrodes);
 }
 
 var getElectrodes = () => {
-  const microdrop = new MicrodropAsync();
+  const microdrop = new MicroDropAsync();
     microdrop.electrodes.activeElectrodes().then((electrodes) => {
       console.log(electrodes);
     });
@@ -269,7 +269,7 @@ const generateName = require('sillyname');
 const yo = require('yo-yo');
 const _ = require('lodash');
 
-const MicrodropAsync = require('@microdrop/async');
+const MicroDropAsync = require('@microdrop/async');
 const UIPlugin = require('@microdrop/ui-plugin');
 
 class StateSaverUI extends UIPlugin {
@@ -287,7 +287,7 @@ class StateSaverUI extends UIPlugin {
   }
 
   async takeSnapshot() {
-    const microdrop = new MicrodropAsync();
+    const microdrop = new MicroDropAsync();
     let snapshots;
     // Try and get previous snapshots if they exist
     try {
@@ -307,7 +307,7 @@ class StateSaverUI extends UIPlugin {
     try {
       this.element.style.opacity = 0.5;
 
-      const microdrop = new MicrodropAsync();
+      const microdrop = new MicroDropAsync();
 
       const msg = {routes: {}, "active-electrodes": []};
       _.set(msg, "__head__.plugin_name", microdrop.name);
