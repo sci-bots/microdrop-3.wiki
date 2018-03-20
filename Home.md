@@ -22,7 +22,7 @@ MicroDrop with MQTT communication and web front end
 > git clone --recursive https://github.com/Lucaszw/microdrop-3
 > cd microdrop-3
 > yarn upgrade:micropede
-> yarn upgrade:uac
+> yarn upgrade:yac
 > lerna bootstrap
 > yarn build
 ```
