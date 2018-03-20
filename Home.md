@@ -21,9 +21,8 @@ MicroDrop with MQTT communication and web front end
 ```sh
 > git clone --recursive https://github.com/Lucaszw/microdrop-3
 > cd microdrop-3
-> npm i --global gulp
-> npm i --global --production windows-build-tools # windows only
-> npm install
-> gulp build
-> gulp start:microdrop
+> yarn upgrade:micropede
+> yarn upgrade:uac
+> lerna bootstrap
+> yarn build
 ```
