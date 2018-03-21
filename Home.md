@@ -11,6 +11,7 @@ MicroDrop with MQTT communication and web front end
 ```sh
 # Install latest
 > npm install https://github.com/sci-bots/microdrop-3
+
 # Install latest release
 > npm install microdrop
 > microdrop-3
@@ -31,7 +32,7 @@ MicroDrop with MQTT communication and web front end
 > yarn upgrade:micropede
 > yarn upgrade:yac
 
-# Bootstrap the packages in the current lerna repo
+# Bootstrap packages in the current lerna repo
 > lerna bootstrap
 
 # Build
