@@ -37,4 +37,7 @@ MicroDrop with MQTT communication and web front end
 
 # Build
 > yarn build
+
+# Launch microdrop
+> yarn start
 ```
