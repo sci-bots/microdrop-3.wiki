@@ -20,7 +20,8 @@ MicroDrop with MQTT communication and web front end
 
 ```sh
 # Install dependencies
-> npm install -g lerna yarn npm-check-updates @yac/yac
+> npm install -g yarn
+> yarn global add lerna @yac/yac npm-check-updates electron
 
 # Clone the github repo
 > git clone --recursive https://github.com/Lucaszw/microdrop-3
