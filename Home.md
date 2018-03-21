@@ -9,9 +9,9 @@ MicroDrop with MQTT communication and web front end
 ## Installing From NPM (Latest, or Release)
 
 ```sh
-# Install latest:
+# Install latest
 > npm install https://github.com/sci-bots/microdrop-3
-# Install latest release:
+# Install latest release
 > npm install microdrop
 > microdrop-3
 ```
@@ -19,11 +19,20 @@ MicroDrop with MQTT communication and web front end
 ## Installing From Source (Latest)
 
 ```sh
+# Install dependencies
 > npm install -g lerna yarn npm-check-updates @yac/yac
+
+# Clone the github repo
 > git clone --recursive https://github.com/Lucaszw/microdrop-3
 > cd microdrop-3
+
+# Make sure you have the latest versions of micropede and yac (these steps are optional)
 > yarn upgrade:micropede
 > yarn upgrade:yac
+
+# Bootstrap the packages in the current lerna repo
 > lerna bootstrap
+
+# Build
 > yarn build
 ```
