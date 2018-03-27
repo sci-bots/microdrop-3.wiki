@@ -1,0 +1,1 @@
+To debug app releases, run the executable through terminal / command prompt (as this will display any errors / log messages during execution). You can either do this by passing the full path to the executable [or just the shortcut on windows] or dragging the executable into terminal/command prompt and pressing enter.
